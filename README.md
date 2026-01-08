@@ -1,54 +1,51 @@
-\# Student Feedback Sentiment Analysis (NLP)
+# Student Feedback Sentiment Analysis (NLP)
 
 
 
-\## Overview
+## Overview
 
 This project classifies student feedback as Positive or Negative using Natural Language Processing techniques.
 
 
 
-\## Tech Stack
+## Tech Stack
 
-\- Python
+- Python
 
-\- Pandas
+- Pandas
 
-\- scikit-learn
+- scikit-learn
 
-\- TF-IDF
+- TF-IDF
 
-\- Logistic Regression
-
-
-
-\## Workflow
-
-1\. Text preprocessing
-
-2\. TF-IDF vectorization
-
-3\. Model training
-
-4\. Evaluation using accuracy and confusion matrix
+- Logistic Regression
 
 
 
-\## Results
+## Workflow
 
-\- High accuracy on test data
+1. Text preprocessing
 
-\- Correct sentiment prediction for unseen feedback
+2. TF-IDF vectorization
 
+3. Model training
 
-
-\## Use Cases
-
-\- Course feedback analysis
-
-\- Review sentiment analysis
-
-\- Educational analytics
+4. Evaluation using accuracy and confusion matrix
 
 
 
+## Results
+
+- High accuracy on test data
+
+- Correct sentiment prediction for unseen feedback
+
+
+
+## Use Cases
+
+- Course feedback analysis
+
+- Review sentiment analysis
+
+- Educational analytics
